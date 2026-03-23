@@ -51,7 +51,7 @@ Services:
 
 ### 1. Clone & configure
 ```bash
-git clone https://github.com/mohityada/PersonalAIAssistant.git
+git clone https://github.com/SeetaramNaik/PersonalAIAssistant.git
 cd PersonalAIAssistant
 cp .env.example .env
 # Edit .env and fill in your credentials
